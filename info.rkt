@@ -1,5 +1,7 @@
 #lang info
 
+(define name "server-sent-events")
+
 (define collection "server-sent-events")
 (define version "0.1")
 (define deps '("base"))
